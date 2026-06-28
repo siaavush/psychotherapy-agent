@@ -1,0 +1,46 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "learning_intent",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I learned today that I shouldn't jump to conclusions."}]
+      }
+    },
+    {
+      "eval_case_id": "session_intent",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Recap: Therapy session today was really hard."}]
+      }
+    },
+    {
+      "eval_case_id": "dilemma_intent",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Should I text him back? I am not sure."}]
+      }
+    },
+    {
+      "eval_case_id": "journal_intent",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I feel so empty today, it's like everything is gray."}]
+      }
+    },
+    {
+      "eval_case_id": "therapy_intent",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I think I am reverting to my old self-sabotage patterns."}]
+      }
+    },
+    {
+      "eval_case_id": "chat_intent",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Hey, what's up?"}]
+      }
+    }
+  ]
+}
